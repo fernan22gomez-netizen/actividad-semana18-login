@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block title %}Iniciar sesión | Cuenta Clara{% endblock %}
+{% block content %}<section class="auth-wrap"><div class="auth-card"><p class="eyebrow">QUÉ BUENO VERTE</p><h1>Inicia sesión</h1><p class="auth-intro">Usa tu nombre de usuario y contraseña para entrar a tu espacio.</p>
+{% if form.errors %}<div class="form-alert">El nombre de usuario o la contraseña no son correctos. Inténtalo de nuevo.</div>{% endif %}
+<form method="post" class="auth-form">{% csrf_token %}{{ form.as_p }}{% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}<button class="button primary full" type="submit">Entrar →</button></form>
+<p class="auth-switch">¿Todavía no tienes cuenta? <a href="{% url 'register' %}">Créala aquí</a>.</p></div></section>{% endblock %}

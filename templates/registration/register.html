@@ -1,0 +1,5 @@
+{% extends 'base.html' %}
+{% block title %}Crear cuenta | Cuenta Clara{% endblock %}
+{% block content %}<section class="auth-wrap"><div class="auth-card"><p class="eyebrow">ÚNETE AL PORTAL</p><h1>Crea tu cuenta</h1><p class="auth-intro">Completa los campos para acceder a las secciones privadas.</p>
+<form method="post" class="auth-form">{% csrf_token %}{{ form.as_p }}<button class="button primary full" type="submit">Crear cuenta →</button></form>
+<p class="auth-switch">¿Ya tienes cuenta? <a href="{% url 'login' %}">Inicia sesión</a>.</p></div></section>{% endblock %}

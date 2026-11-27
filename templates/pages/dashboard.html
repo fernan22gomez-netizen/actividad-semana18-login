@@ -1,0 +1,3 @@
+{% extends 'base.html' %}
+{% block title %}Mi panel | Cuenta Clara{% endblock %}
+{% block content %}<section class="content-page"><p class="eyebrow">ÁREA PRIVADA</p><h1>¡Hola, {{ user.username }}!</h1><p class="lead">Has iniciado sesión correctamente. Esta página solo se muestra a usuarios autenticados.</p><div class="panel-card"><span class="panel-icon">✓</span><div><h2>Sesión activa</h2><p>Tu cuenta está conectada. Puedes visitar las secciones privadas desde el menú.</p></div></div><a class="button secondary" href="{% url 'services' %}">Ver servicios →</a></section>{% endblock %}
